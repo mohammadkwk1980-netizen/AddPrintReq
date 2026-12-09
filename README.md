@@ -2,6 +2,8 @@
 
 Request Form PDF printing add-on for the existing Flask-based Satellite Requests software.
 
+**Source files:** [request_print_feature.py](request_print_feature.py) and [static/request_print.js](static/request_print.js)
+
 **Package:** [Satellite_Request_Print_PDF_Addon.zip](Satellite_Request_Print_PDF_Addon.zip)
 
 **Installation:** [INSTALLATION.md](INSTALLATION.md)
